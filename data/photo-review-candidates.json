@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:11:23.083739+00:00",
+  "generated_at": "2026-12-02T00:04:23.032216+00:00",
   "warning": "Candidates are NOT approved photographs; manually verify subject, rights and attribution.",
   "restaurants": {
     "node/9391849713": {
@@ -23,20 +23,6 @@
           "source": "https://commons.wikimedia.org/wiki/File:Sevillano_looking_smart_with_its_new_lights._%2827326345308%29.jpg",
           "matched_words": [
             "sevillano"
-          ],
-          "status": "needs_manual_identity_and_license_review"
-        }
-      ]
-    },
-    "node/322819142": {
-      "name": "El Puente",
-      "candidates": [
-        {
-          "title": "File:Jt spain nerja puente viejo.JPG",
-          "source": "https://commons.wikimedia.org/wiki/File:Jt_spain_nerja_puente_viejo.JPG",
-          "distance_m": 53.4,
-          "matched_words": [
-            "puente"
           ],
           "status": "needs_manual_identity_and_license_review"
         }

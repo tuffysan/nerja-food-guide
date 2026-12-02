@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-30T17:24:21.164771+00:00",
+  "updated_at": "2026-12-02T00:15:23.204675+00:00",
   "scope": "OpenStreetMap restaurant records only; additional curated listings may exist",
   "note": "No menu/photo is fabricated. Status is evidence coverage, not proof a restaurant lacks a menu.",
   "stats": {
-    "total": 183,
+    "total": 184,
     "with_dishes": 3,
     "with_menu_link_or_dishes": 8,
     "with_photo": 1,
-    "missing_menu": 175,
-    "missing_photo": 182
+    "missing_menu": 176,
+    "missing_photo": 183
   },
   "restaurants": [
     {
@@ -584,6 +584,16 @@
     {
       "id": "node/1739162249",
       "name": "El Merendón",
+      "menu_status": "not_found",
+      "dish_count": 0,
+      "photo_status": "not_found",
+      "address_status": "not_found",
+      "website_status": "not_found",
+      "source_url": null
+    },
+    {
+      "id": "node/14433964361",
+      "name": "El Mirador",
       "menu_status": "not_found",
       "dish_count": 0,
       "photo_status": "not_found",
