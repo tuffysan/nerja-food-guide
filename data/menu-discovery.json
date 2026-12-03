@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T00:09:53.027385+00:00",
+  "updated_at": "2026-12-03T05:23:50.985513+00:00",
   "note": "Official and third-party sources are labeled separately. QR links are candidates, not verified menus.",
   "restaurants": {
     "node/3328393211": {
@@ -970,13 +970,13 @@
           "url": "https://www.restauranteoculto.com/carta",
           "kind": "web",
           "status": "candidate",
-          "source": "https://www.restauranteoculto.com/reservar"
+          "source": "https://www.restauranteoculto.com/contacto"
         },
         {
           "url": "https://www.restauranteoculto.com/menu-grupos",
           "kind": "web",
           "status": "candidate",
-          "source": "https://www.restauranteoculto.com/reservar"
+          "source": "https://www.restauranteoculto.com/contacto"
         },
         {
           "url": "https://www.restauranteoculto.com/en/menu/",

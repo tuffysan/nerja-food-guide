@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:04:23.032216+00:00",
+  "generated_at": "2026-12-03T05:16:33.463605+00:00",
   "warning": "Candidates are NOT approved photographs; manually verify subject, rights and attribution.",
   "restaurants": {
     "node/9391849713": {
@@ -23,6 +23,38 @@
           "source": "https://commons.wikimedia.org/wiki/File:Sevillano_looking_smart_with_its_new_lights._%2827326345308%29.jpg",
           "matched_words": [
             "sevillano"
+          ],
+          "status": "needs_manual_identity_and_license_review"
+        }
+      ]
+    },
+    "node/292586998": {
+      "name": "Restaurante Cueva de Nerja",
+      "candidates": [
+        {
+          "title": "File:Cueva de Nerja 2020.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_2020.jpg",
+          "distance_m": 34.4,
+          "matched_words": [
+            "cueva"
+          ],
+          "status": "needs_manual_identity_and_license_review"
+        },
+        {
+          "title": "File:Sala del Cataclismo, Cuevas de Nerja.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sala_del_Cataclismo%2C_Cuevas_de_Nerja.jpg",
+          "distance_m": 41.0,
+          "matched_words": [
+            "cueva"
+          ],
+          "status": "needs_manual_identity_and_license_review"
+        },
+        {
+          "title": "File:Cueva de Nerja (Maro). Nerja.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_%28Maro%29._Nerja.jpg",
+          "distance_m": 45.2,
+          "matched_words": [
+            "cueva"
           ],
           "status": "needs_manual_identity_and_license_review"
         }
