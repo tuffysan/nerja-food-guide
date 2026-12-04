@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:16:33.463605+00:00",
+  "generated_at": "2026-12-04T06:08:55.695976+00:00",
   "warning": "Candidates are NOT approved photographs; manually verify subject, rights and attribution.",
   "restaurants": {
     "node/9391849713": {
@@ -28,33 +28,15 @@
         }
       ]
     },
-    "node/292586998": {
-      "name": "Restaurante Cueva de Nerja",
+    "node/922686821": {
+      "name": "San Miguel",
       "candidates": [
         {
-          "title": "File:Cueva de Nerja 2020.jpg",
-          "source": "https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_2020.jpg",
-          "distance_m": 34.4,
+          "title": "File:Nerja, the café \"San Miguel\" at the street \"Calle Castilla Pérez\".jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Nerja%2C_the_caf%C3%A9_%22San_Miguel%22_at_the_street_%22Calle_Castilla_P%C3%A9rez%22.jpg",
+          "distance_m": 20.8,
           "matched_words": [
-            "cueva"
-          ],
-          "status": "needs_manual_identity_and_license_review"
-        },
-        {
-          "title": "File:Sala del Cataclismo, Cuevas de Nerja.jpg",
-          "source": "https://commons.wikimedia.org/wiki/File:Sala_del_Cataclismo%2C_Cuevas_de_Nerja.jpg",
-          "distance_m": 41.0,
-          "matched_words": [
-            "cueva"
-          ],
-          "status": "needs_manual_identity_and_license_review"
-        },
-        {
-          "title": "File:Cueva de Nerja (Maro). Nerja.jpg",
-          "source": "https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_%28Maro%29._Nerja.jpg",
-          "distance_m": 45.2,
-          "matched_words": [
-            "cueva"
+            "miguel"
           ],
           "status": "needs_manual_identity_and_license_review"
         }
